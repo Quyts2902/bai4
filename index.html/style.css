@@ -1,0 +1,116 @@
+
+body {
+  background-color: #99CCFF;
+  font-family: "Times New Roman", serif;
+  font-size: 14px;
+  margin: 0;
+  padding: 0;
+}
+
+table.logo {
+  width: 300px;
+  height: 65px;
+  margin: 15px auto;
+  border: 2px solid #666666;
+  border-radius: 10px;
+  background: linear-gradient(#00FFFF, #66FFFF);
+  text-align: center;
+  box-shadow: 2px 2px 4px #666666;
+  border-spacing: 0;
+}
+
+table.logo td {
+  height: 50%;
+  font-weight: bold;
+  line-height: 28px;
+}
+
+table.logo .top {
+  font-size: 23px;
+  border-bottom: 3px solid #000;
+}
+
+table.logo .bottom {
+  font-size: 23px;
+}
+
+.title {
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+  margin: 8px 0;
+}
+.subtitle {
+  text-align: center;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+table.form {
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+table.form td {
+  padding: 5px 6px;
+  vertical-align: middle;
+}
+td.label {
+  text-align: left;
+  width: 200px;      
+  padding-right: 25px; 
+  font-size: 15px;    
+  font-weight: bold;
+}
+.bold-label {
+  font-weight: bold;
+}
+td.field {
+  text-align: left;
+  width: 400px;
+  font-size: 14px;     
+}
+
+input[type="text"], select {
+  border: 1px solid #666;
+  height: 20px;
+  font-size: 13px;
+  padding: 2px 4px;
+}
+
+.long { width: 300px; }
+.mid { width: 150px; }
+.short { width: 60px; }
+
+textarea {
+  border: 1px solid #666;
+  width: 350px;
+  height: 100px;
+}
+
+.line {
+  border-top: 1px solid #666;
+  margin: 17px 0;
+}
+
+table.opts td {
+  padding-right: 40px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+}
+
+.align-top {
+  vertical-align: top;
+}
+
+.buttons {
+  text-align: center;
+  margin-top: 10px;
+}
+input[type="submit"], input[type="reset"] {
+  background-color: #DDDDDD;
+  border: 1px solid #666;
+  padding: 3px 8px;
+  margin: 0 5px;
+  font-size: 13px;
+  cursor: pointer;
+}
